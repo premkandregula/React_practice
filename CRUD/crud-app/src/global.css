@@ -1,0 +1,25 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+    
+}
+.dashboard{
+    width: 100%;
+    padding: 0px 100px; 
+}
+.dashboard>h1{
+    margin: 20px 0px;
+}
+table{
+    width: 100%;
+    
+}
+table ,th,td{
+    border:2px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+}
